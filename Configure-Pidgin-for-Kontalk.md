@@ -30,11 +30,20 @@ In the advanced tab chose:
 * connect server: _localhost_
 
 ### Compile the Pidgin plugins
-**Compile the Kontalk plugin for Pidgin**. Download the [Kontalk plugin for Pidgin](https://github.com/kontalk/client-adapters/tree/master/pidgin) to your computer (please refer to the git command to download) the compile it with:
+**Compile and install the Kontalk plugin for Pidgin**. Download the [Kontalk plugin for Pidgin](https://github.com/kontalk/client-adapters/tree/master/pidgin) to your computer and compile it:
 
 `make`
 
 Then install the plugin in the folder `~/.purple/plugins` with the command
+
+`make install`
+
+**Compile and install the pidgin-xmpp-receipts**. Download the [pidgin-xmpp-receipts](https://github.com/kontalk/pidgin-xmpp-receipts) to your computer and compile it:
+
+`make`
+
+Then install the plugin in the folder `~/.purple/plugins` with the command
+
 `make install`
 
 ### Import you private key and configure the Kontalk plugin for Pidgin
