@@ -55,4 +55,4 @@ Now you need to know which is the ID of your private key. Run
 
 gpg --list-key
 
-and look for a key named <long-hash@beta.kontalk.net>, copy the ID the go to Pidgin > Tools > Plugin, select and activate the "Kontalk integration" then chose configure and paste the ID of your private key. Then activate the plagin XMPP Receips 0.6
+and look for a key named `<long-hash@beta.kontalk.net>`, copy the ID the go to Pidgin > Tools > Plugin, select and activate the "Kontalk integration" then chose configure and paste the ID of your private key. Then activate the plagin XMPP Receips 0.6
