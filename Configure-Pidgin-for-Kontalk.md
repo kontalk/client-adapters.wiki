@@ -6,7 +6,12 @@ To make Pidgin running on the Kontalk network you need the following prerequisit
 2. https://pidgin.im/
 
 ### Kontalk keys and SSL tunnel bridge
-Open Kontalk messanger in your mobile then go to the Settings menu and chose _Export your personal key_. This will save in your ssd card the file _kontalk-keys.zip_ which will include you personal key and the login certificates.
+**Export the Kontalk keys**. Open Kontalk messanger in your mobile then go to the Settings menu and chose _Export your personal key_. This will save in your sd card the file _kontalk-keys.zip_ which will contains your personal key and the login certificates. Then transfer the file _kontalk-keys.zip_ to you GNU/Linux box.
+
+**Start the SSL tunnel bridge**. Create the folder "kontalk" in your home directory (it does not matter the name of the folder), unzip inside the kontalk folder the file _kontalk-keys.zip_ the move the file kontalk-login.crt and kontalk-login.key inside the folder kontalk. Then download the file [ssl_bridge.py](https://github.com/kontalk/client-adapters/tree/master/tunnel) into the kontalk folder. Make the ssl_bridge.py script executable with:
+
+`chmod 755 ssl_bridge.py`
+
 
 ### Configure your Pidgin client
 TODO
