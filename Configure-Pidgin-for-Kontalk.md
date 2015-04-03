@@ -46,4 +46,13 @@ Then install the plugin in the folder `~/.purple/plugins` with the command
 
 `make install`
 
-### Import you private key and configure the Kontalk plugin for Pidgin
+### Import your private key and configure the Kontalk plugin for Pidgin
+Extract the file `kontalk-private.asc` from the file `kontalk-keys.zip` and import it in your gpg keyring:
+
+gpg --import kontalk-private.asc
+
+Now you need to know which is the ID of your private key. Run
+
+gpg --list-key
+
+and look for a key named <long-hash@beta.kontalk.net>, copy the ID the go to Pidgin > Tools > Plugin, select and activate the "Kontalk integration" then chose configure and paste the ID of your private key. Then activate the plagin XMPP Receips 0.6
