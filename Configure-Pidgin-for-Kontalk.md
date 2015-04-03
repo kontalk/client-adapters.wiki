@@ -18,15 +18,16 @@ Now that you have the files _ssl_bridge.py_, _kontalk-login.crt_ and _kontalk-lo
 
 ### Configure your Pidgin client
 Open Pidgin in the Account menu chose Manage you account the create a new XMPP account with the following parameters:
-* Protocol: XMPP
-* Username: chose-your-user
-* Domain: beta.kontalk.net
-* Password: Chose you password (and flag remember it)
-* In the advanced tab chose:
-* Security of connection: Use encryption if available
-* check Allow plaintext auth over unencrypted streams
-* connect port: 5224
-* connect server: localhost
+* Protocol: _XMPP_
+* Username: _chose-your-user_
+* Domain: _beta.kontalk.net_
+* Password: _Chose your password (and flag remember it)_
+
+In the advanced tab chose:
+* Security of connection: _Use encryption if available_
+* check _Allow plaintext auth over unencrypted streams_
+* connect port: _5224_
+* connect server: _localhost_
 
 ### Compile the Pidgin plugins
 
