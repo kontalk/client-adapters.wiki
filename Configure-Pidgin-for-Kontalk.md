@@ -5,8 +5,8 @@ To make Pidgin running on the Kontalk network you need the following prerequisit
 1. http://kontalk.org/
 2. https://pidgin.im/
 
-### Transfer the Kontalk keys and start the SSL tunnel bridge
-TODO
+### Kontalk keys and SSL tunnel bridge
+Open Kontalk messanger in your mobile then go to the Settings menu and chose _Export your personal key_. This will save in your ssd card the file _kontalk-keys.zip_ which will include you personal key and the login certificates.
 
 ### Configure your Pidgin client
 TODO
