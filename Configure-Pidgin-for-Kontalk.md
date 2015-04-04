@@ -47,7 +47,7 @@ Now you need to know which is the ID of your private key. Run
 
 and look for a key with you Kontalk's name and something like `<long-hash@beta.kontalk.net>`. 
 
-**Configure the Kontalk plugin for Pidgin**. Copy the ID of the key then go to Pidgin > Tools > Plugin, check "Kontalk integration" then chose _Configure_ and paste the ID of your private key. Then activate the plugins Kontalk integration and XMPP Receipts 0.6.
+**Configure the Kontalk plugin for Pidgin**. Copy the ID of the key then go to Pidgin > Tools > Plugins, check "Kontalk integration" then chose _Configure_ and paste the ID of your private key. Then activate the plugins Kontalk integration and XMPP Receipts 0.6.
 
 ### Configure your Pidgin client
 Open Pidgin in the _Account menu_ chose _Manage your account_, then create a new XMPP account with the following parameters:
