@@ -1,3 +1,1 @@
-> This page is under construction.
-
-Welcome to the client-adapters wiki!
+* [How to configure Pidgin for Kontalk](https://github.com/kontalk/client-adapters/wiki/Configure-Pidgin-for-Kontalk)
