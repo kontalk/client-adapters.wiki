@@ -16,7 +16,9 @@ chmod 755 ssl_bridge.py
 
 Now that you should have the files _ssl_bridge.py_, _kontalk-login.crt_ and _kontalk-login.key_ you are ready to run the SSL tunnel bridge with the following command:
 
-`./ssl_bridge.py -d -p 5224 --domain beta.kontalk.net -c kontalk-login.crt -k kontalk-login.key beta.kontalk.net:5222`
+```
+./ssl_bridge.py -d -p 5224 --domain beta.kontalk.net -c kontalk-login.crt -k kontalk-login.key beta.kontalk.net:5222
+```
 
 That comand will listen on port 5224 which will be forwarded to beta.kontalk.net:5222 after STARTTLS has been negotiated.
 
