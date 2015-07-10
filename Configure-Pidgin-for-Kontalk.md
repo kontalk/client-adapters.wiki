@@ -37,13 +37,18 @@ make
 ```
 
 ### Import your private key and configure the Kontalk plugin for Pidgin
-**Import your private key**. Extract the file `kontalk-private.asc` from the file `kontalk-keys.zip` and import it in your gpg keyring:
+**Import your key pair**. Extract `kontalk-private.asc` and `kontalk-public.asc` from `kontalk-keys.zip` and import them in your gpg keyring:
 
-`gpg --import kontalk-private.asc`
+```
+gpg --import kontalk-private.asc
+gpg --import kontalk-public.asc
+```
 
 Now you need to know which is the ID of your private key. Run
 
-`gpg --list-key`
+```
+gpg --list-key
+```
 
 and look for a key with you Kontalk's name and something like `<long-hash@beta.kontalk.net>`. 
 
