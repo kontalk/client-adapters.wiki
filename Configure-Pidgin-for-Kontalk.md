@@ -24,7 +24,14 @@ That comand will listen on port 5224 which will be forwarded to beta.kontalk.net
 
 
 ### Install Pidgin plugins
-**Compile and install the Kontalk plugin for Pidgin**. Download the [Kontalk plugin for Pidgin](https://github.com/kontalk/client-adapters/tree/master/pidgin) to your computer and install it with:
+**Compile and install the Kontalk plugin for Pidgin**.
+
+You'll need header files for pidgin and gpgme library. On debian based systems run
+```
+sudo apt-get install pidgin-dev libgpgme11-dev
+```
+
+Download the [Kontalk plugin for Pidgin](https://github.com/kontalk/client-adapters/tree/master/pidgin) to your computer and install it with:
 
 ```
 make install
