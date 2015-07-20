@@ -48,6 +48,8 @@ make install
 ### Import your private key and configure the Kontalk plugin for Pidgin
 **Import your key pair**. Extract `kontalk-private.asc` and `kontalk-public.asc` from `kontalk-keys.zip` and import them in your gpg keyring:
 
+Note: Since Kontalk uses new ECC (Elliptic Curve Crypto)  keys, you will need gpg version 2.1.6 or later
+
 ```
 gpg --import kontalk-private.asc
 gpg --import kontalk-public.asc
