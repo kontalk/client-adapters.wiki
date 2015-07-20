@@ -42,7 +42,7 @@ You will find the plugin in `~/.purple/plugins`, ready to be used by Pidgin.
 **Compile and install pidgin-xmpp-receipts plugin**. Download the [pidgin-xmpp-receipts](https://github.com/kontalk/pidgin-xmpp-receipts) to your computer and install it using the same command:
 
 ```
-make
+make install
 ```
 
 ### Import your private key and configure the Kontalk plugin for Pidgin
