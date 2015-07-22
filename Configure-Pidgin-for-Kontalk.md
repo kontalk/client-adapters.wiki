@@ -3,6 +3,7 @@ To have Pidgin running on the Kontalk network you need the following prerequisit
 
 * A mobile device with [Kontalk Messenger](http://kontalk.org/) installed and configured for sending messages
 * [Pidgin](https://pidgin.im/) installed on your GNU/Linux machine.
+* [GnuPG](https://gnupg.org/) version 2.1.3 or newer  on your GNU/Linux machine.
 
 ### Kontalk keys and SSL tunnel bridge
 **Export your Kontalk key**. Open Kontalk Messenger in your mobile, go to the Settings menu and chose _Export your personal key_. This will save in your SD card the file _kontalk-keys.zip_ which contains your personal key and login certificates.
